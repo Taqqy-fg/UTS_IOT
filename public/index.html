@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌡️ Dashboard IoT UTS Taqqy Fazha G</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌤️ Monitoring IoT UTS</h1>
+    <div class="cards">
+      <div class="card suhu">
+        <h2>Suhu</h2>
+        <p id="suhu">-- °C</p>
+      </div>
+      <div class="card kelembapan">
+        <h2>Kelembapan</h2>
+        <p id="kelembapan">-- %</p>
+      </div>
+      <div class="card cahaya">
+        <h2>Kecerahan</h2>
+        <p id="ldr">-- %</p>
+      </div>
+    </div>
+
+    <div class="pompa">
+      <h2>💧 Kontrol Pompa</h2>
+      <button id="onBtn">ON</button>
+      <button id="offBtn">OFF</button>
+      <p>Status: <span id="status">OFF</span></p>
+    </div>
+
+    <footer>
+      <p>📡 ESP32 – MQTT – Node.js | By Taqqy Fazha G</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

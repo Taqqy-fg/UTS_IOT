@@ -1,0 +1,69 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #74ebd5, #ACB6E5);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  padding: 40px;
+}
+
+h1 {
+  font-size: 2em;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  width: 180px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+  color: #777;
+  margin-bottom: 10px;
+}
+.card p {
+  font-size: 1.8em;
+  font-weight: bold;
+  margin: 0;
+}
+
+#suhu { color: #ff5722; }
+#kelembapan { color: #03a9f4; }
+#ldr { color: #ffc107; }
+
+button {
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  margin: 5px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+}
+#onBtn {
+  background: #4CAF50;
+}
+#offBtn {
+  background: #f44336;
+}
+
+footer {
+  margin-top: 40px;
+  color: #444;
+  font-size: 0.9em;
+}
